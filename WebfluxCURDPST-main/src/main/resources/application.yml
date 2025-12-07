@@ -1,0 +1,10 @@
+spring:
+  data:
+    mongodb:
+      database: productDB
+      host: localhost
+      port: 27017
+  main:
+    web-application-type: reactive
+server:
+  port: 8080
